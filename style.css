@@ -1,0 +1,160 @@
+/* h2 {
+    font-family: 'Ephesis', cursive;
+    font-size: 50px;
+}
+
+h3 {
+    font-family: 'Roboto', sans-serif;
+} */
+/* 
+ .imagen-de-gatos{
+    width: 200px;
+    border-width: 10px;
+    border-color: blue;
+    border-style: solid dashed dotted double;
+} */
+
+/* .bordes-redondeados{
+    border-radius: 50%;
+}
+
+div{
+    background-color: blue;
+}
+
+.contenedor-listas{
+    background-color: silver;
+
+} */
+
+/* #titulo-app-gatos{
+    font-size: 30px;
+    color: green;
+    font-family: 'Segoe UI' 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#imagen-de-gatos{
+   border-radius: 50%;
+   border-width: 5px; 
+   border-style: solid;
+   border-color: brown;
+}
+
+#lista-gatos-aman{
+    font-size: 15px;
+    color: blueviolet;
+}
+
+#lista-gatos-odian{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* div{
+    border-width: 4px;
+    border-color: black;
+    border-style: solid;
+}
+
+img{
+    padding: 25px;
+    padding: 20px 15px 5px 10px;
+    padding-top: 20px;
+    padding-right: 15px;
+    padding-left: 10px; 
+    padding-bottom: 5px;
+    margin: 25px;
+    margin: 20px 15px;
+    margin-top: 20px;
+    margin-right: 15px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    border-color: black;
+    border-width: 4px;
+    border-style: solid;
+} */
+
+/* img[alt]{
+    border-radius: 50%;
+}
+
+input[tyoe="radio"]{
+    margin: 25px;
+}
+input[type="checkbox"]{
+    margin: 8px;
+}
+
+a[href="https://www.freecodecamp.org/espanol/"]{
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+} */
+
+/* PARA index1.html */
+#contenedor-principal{
+    color: white;
+    padding: 5px;
+    font-size: 10px;
+    background-color: yellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.rectangulo{
+    padding: 5px;
+    margin: 5px;
+}
+
+.px{
+    background-color: crimson;
+    width: 200px;
+}
+
+.vw{
+    background-color: darkmagenta;
+    width: 20vw;
+}
+
+.em{
+    background-color: green;
+    width: 15em;
+    font-size: 1.5em;
+}
+
+/* Volvemos al index.html */
+
+/* body{
+    color: chocolate;
+} */
+
+/* PARA index2.html */
+/* .texto-azul{
+    color: blue;
+}
+
+.texto-morado{
+    color: purple;
+} */
+
+/* a{
+    text-decoration: purple wavy underline;
+} */
+
+/* #enlace-principal{
+    color: green;
+    text-decoration: green wavy underline;
+}
+
+.sin-subrayado{
+    color: blue;
+    text-decoration: none;
+} */
+
+/* PARA index2.html */
+#titulo{
+    color: black;
+}
+
+.texto-azul{
+    color: blue !important;
+}

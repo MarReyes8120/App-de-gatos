@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>AppDeGatos</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Ephesis&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <!-- <div>
+            <img src="https://bit.ly/fcc-relaxing-cat" alt="Un lindo gato naranja recostado sobre su espalda">
+        </div> -->
+        <h2 id="titulo-app-gatos">AppDeGatos</h2>
+        <main>
+           <h3>Imágenes de gatos</h3>
+            <!-- TODO:Agregar enlace a imágenes de gatos -->
+
+           <!-- Enlaces que abren en una nueva pestaña -->
+            <p>Haz click aquí para ver más 
+                <a href="https://www.freecodecamp.org/espanol/" 
+                target="_blank" rel="noopener noopener"> imágenes de gatos.</a> <!-- Se hizo un enlace en las palabras "imágenes de gatos", target es para abrir el enlace en una nueva pestaña -->
+                 <!-- y rel nos ayuda a mejorar la seguridad y el rendimiento al abrir enlaces en nuevas pestañas  -->
+            </p>
+
+            <!-- <a href="https://www.freecodecamp.org/espanol/" target="_blank" rel="noopener noreferrer"><img src="https://bit.ly/fcc-relaxing-cat" alt="Un lindo gato naranja recostado sobre su espalda"></a> -->
+            <!-- <img src="imagenes/lasagna.png" alt="Lasaña"> -->
+
+            <!-- Enlaces no lleva a ninguna parte/ dead link -->
+            <!-- <p>Haz click aquí para ver más
+                <a href="#"
+                  target="_blank" rel="noopener noopener"> imágenes de gatos.</a> <!--Se hizo un enlace en las palabras "imágenes de gatos", target es para abrir el enlace en una nueva pestaña -->
+                <!-- y rel nos ayuda a mejorar la seguridad y el rendimiento al abrir enlaces en nuevas pestañas  -->
+            <!-- </p> -->
+
+            <a href="#" target="_blank" rel="noopener noreferrer"><img src="https://bit.ly/fcc-relaxing-cat"   class="bordes-redondeados" alt="Un lindo gato naranja recostado sobre su espalda"></a>
+
+             <hr> <!--hr se usa para una linea horizontal que separa secciones -->
+
+            <h3>Listas de Gatos</h3>
+
+             <div class="contenedor-listas"> <!--div se usa para agrupar elementos  -->
+                 <p>Cosas que los gatos <em>aman:</em></p> <!--em el texto se usa para enfatizar una palabra en cursiva -->
+                <!-- Lista no ordenada -->
+                <ul id="lista-gatos-aman">
+                    <li>Menta gatuna</li>
+                    <li>Apuntadores Láser</li>
+                     <li><s>Lasaña</s></li><!-- s se usa para texto tachado -->
+                </ul>
+
+                <img class="bordes-redondeados" src="imagenes/lasagna.png" alt="Lasaña">
+
+                <p>Cosas que los gatos <strong>odian:</strong></p>
+                <!-- Lista ordenada -->
+                <ol id="lista-gatos-odian">
+                    <li>Tratamientos antipulgas</li>
+                    <li>Truenos</li>
+                    <li>Otros gatos</li>
+                </ol>
+            </div>
+            <img id="imagen-de-gatos" src="imagenes/gatos.jpg" class="imagen-de-gatos">
+            <!-- <En esta seccion nos ayuda a navegar por los diferentes párrafos: -->
+            <!-- <a href="#parrafo-1">Párrafo 1</a> -->
+            <!-- <a href="#parrafo-2">Párrafo 2</a> -->
+            <!-- <a href="#parrafo-3">Párrafo 3</a> -->
+            <!-- <a href="#parrafo-4">Párrafo 4</a>  -->
+
+            <!-- <h3 id="parrafo-1">Párrafo 1</h3> -->
+            <!-- id nos ayuda a identificar cada párrafo para poder navegar a ellos mediante los enlaces de arriba -->
+
+            <!-- <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, 
+                hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, 
+                shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. Kitty ipsum dolor sit amet, 
+                shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p> -->
+
+            <!-- <h3 id="parrafo-2">Párrafo 2</h3> -->
+
+            <!-- <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched. 
+                Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, 
+                hairball run catnip eat the grass sniff. Purr jump eat the grass rip the couch scratched sunbathe, 
+                shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p> -->
+
+            <!-- <h3 id="parrafo-3">Párrafo 3</h3> -->
+
+            <!-- <p>Meowwww loved it, hated it, loved it, hated it yet spill litter box, scratch at owner, destroy all furniture, 
+                especially couch or lay on arms while you're using the keyboard. Missing until dinner time toy mouse squeak roll over. 
+                With tail in the air lounge in doorway. Man running from cops stops to pet cats, goes to jail.</p> -->
+
+            <!-- <h3 id="parrafo-4">Párrafo 4</h3>  -->
+
+            <!-- <p>Intently stare at the same spot poop in the plant pot but kitten is playing with dead mouse. 
+                Get video posted to internet for chasing red dot leave fur on owners clothes meow to be let out and mesmerizing birds leave fur on owners 
+                clothes or favor packaging over toy so purr for no reason. Meow to be let out play time intently sniff hand run outside as soon as door open 
+                yet destroy couch.</p> -->
+
+            <form action="/enviar-respuesta">
+                <!-- Botones de Radio: -->
+                <label for="interior"><input id="interior" type="radio" name="interior-exterior">Interior</label>
+                <br>
+                <label for="exterior"><input id="exterior" type="radio" name="interior-exterior">Exterior</label>
+                <br>
+
+                <!-- Casillas de verificación: -->
+                <label for="carinoso"><input type="checkbox" name="personalidad" checked> Cariñoso</label>
+                <br>
+                <label for="perezoso"><input type="checkbox" name="personalidad" checked> Perezoso</label>
+                <br>
+                <label for="energetico"><input type="checkbox" name="personalidad" checked> Enérgico</label>
+                <br>
+
+                <!-- Texto y Botón de envío: -->
+                <input type="text" placeholder="URL de la foto de tu gato" required>
+                 <br> <!--br se usa para un salto de línea  -->
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+
+        <footer>
+            <p><small> Sin Derechos de Autor - 
+                <a href="https://www.freecodecamp.org/espanol/" target="_blank">freeCodeCamp.org</a>
+            </small></p> small se usa para texto pequeño
+        </footer>
+
+    </body>
+</html>
